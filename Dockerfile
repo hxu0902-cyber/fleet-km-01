@@ -1,4 +1,7 @@
-FROM ghcr.io/xtls/xray-core:latest
-COPY config.json /usr/local/etc/xray/config.json
+FROM node:22-alpine
+WORKDIR /app
+COPY package.json ./
+RUN npm install --omit=dev
+COPY server.js ./
 EXPOSE 8080
-CMD ["run", "-config", "/usr/local/etc/xray/config.json"]
+CMD ["node", "server.js"]
