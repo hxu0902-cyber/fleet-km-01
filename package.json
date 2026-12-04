@@ -1,0 +1,1 @@
+{"name":"fleet-km-01","version":"1.0.0","description":"Fleet KM-01 VLESS+WS node","main":"server.js","private":true,"dependencies":{"ws":"^8.18.3"}}
